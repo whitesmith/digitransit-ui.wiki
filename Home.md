@@ -4,6 +4,10 @@ Install dependencies
 
 `yarn install`
 
+Install env-cmd
+
+`npm install -g env-cmd`
+
 Create an .env file with:
 ```
 CONFIG=porto 
@@ -14,5 +18,5 @@ MAP_URL=http://tile.stamen.com/toner-lite/
 
 Run dev server with configs
 
-`./node_modules/.bin/env-cmd .env yarn dev`
+`env-cmd .env yarn dev`
 
