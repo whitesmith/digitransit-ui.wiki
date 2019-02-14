@@ -1,12 +1,11 @@
 # How to run the project
 
-Install dependencies
-
-`yarn install`
-
-Install env-cmd
-
-`npm install -g env-cmd`
+```
+# Install dependencies
+yarn install
+# Install env-cmd
+npm install -g env-cmd
+```
 
 Create an .env file with:
 ```
@@ -20,3 +19,9 @@ Run dev server with configs
 
 `env-cmd .env yarn dev`
 
+# Deploy
+
+```
+bundle install
+cap production deploy
+```
